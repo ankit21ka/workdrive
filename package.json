@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "eslint": "^9.35.0",
+    "react-router-dom": "^7.9.1",
+    "sass": "^1.92.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.35.0",
+    "eslint-plugin-react": "^7.37.5",
+    "globals": "^16.4.0"
+  }
+}
